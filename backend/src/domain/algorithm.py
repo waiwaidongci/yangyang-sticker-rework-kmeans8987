@@ -65,6 +65,11 @@ def evaluate(rows, params):
                 {"residue_profile": label, **dict(zip(FIELDS, map(number, centroids[index])))}
                 for label, index in zip(profiles, order)
             ],
+            "scaling": {
+                "fields": list(FIELDS),
+                "mean": [number(value) for value in scaler.mean_],
+                "std": [number(value) for value in scaler.scale_],
+            },
         },
         "records": records,
     }

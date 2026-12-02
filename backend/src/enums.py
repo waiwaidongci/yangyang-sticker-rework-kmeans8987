@@ -5,6 +5,7 @@ class Role(StrEnum):
     ANALYST = "analyst"
     REVIEWER = "reviewer"
     READER = "reader"
+    LEADER = "leader"
 
 
 class RunState(StrEnum):
@@ -17,3 +18,8 @@ class RunState(StrEnum):
 class Verdict(StrEnum):
     APPROVE = "approve"
     REJECT = "reject"
+
+
+class ShiftState(StrEnum):
+    OPEN = "open"
+    HALTED = "halted"
